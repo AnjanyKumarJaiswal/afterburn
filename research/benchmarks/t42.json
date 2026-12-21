@@ -1,0 +1,22 @@
+{
+  "taskId": "T42",
+  "scopeRevision": "S1",
+  "simulated": true,
+  "budgetTokens": 20000,
+  "requiredItems": 9,
+  "paperReviews": { "count": 8, "tokensEach": 1500 },
+  "correction": { "paper": 7, "tokens": 2000 },
+  "comparisonTokens": 4000,
+  "scenarios": [
+    {
+      "action": "Edit one section",
+      "optionalTokens": 800,
+      "expected": { "usedTokens": 18800, "remainingTokens": 1200, "acceptedItems": 9 }
+    },
+    {
+      "action": "Rewrite the draft",
+      "optionalTokens": 3000,
+      "expected": { "usedTokens": 17000, "remainingTokens": 3000, "acceptedItems": 8 }
+    }
+  ]
+}

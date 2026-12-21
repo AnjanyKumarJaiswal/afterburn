@@ -1,0 +1,39 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.log
+
+# pnpm, Turbo and generated JavaScript
+node_modules/
+.pnpm-store/
+.turbo/
+dist/
+coverage/
+*.tsbuildinfo
+.next/
+next-env.d.ts
+.wxt/
+.output/
+packages/database/src/generated/
+
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Local CLI binaries and offline data
+apps/cli/bin/
+apps/cli/afterburn
+apps/cli/afterburn.exe
+*.sqlite*
+*.db
+*.db-shm
+*.db-wal
+
+# Machine-specific files
+.DS_Store
+Thumbs.db
